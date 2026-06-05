@@ -1,0 +1,46 @@
+.container {
+  position: relative;
+  width: 600px;
+  margin: 60px auto;
+}
+
+.coverImage {
+  display: block;
+  border-radius: 35px;
+  width: 100%;
+}
+
+.paragraph {
+  position: absolute;
+  width: 400px;
+  left: 20px;
+  top: 70px;
+  color: white;
+}
+
+.tint {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.249);
+  position: absolute;
+  border-radius: 35px;
+}
+
+.link {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.btn {
+  width: 130px;
+  height: 55px;
+  border-radius: 40px;
+  position: absolute;
+  top: 200px;
+  left: 20px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
